@@ -156,6 +156,34 @@ Linear Algebra ──→ Calculus ──→ Probability ──→ Information Th
 | 03 | State Space Models | Mamba, S4, linear recurrences | 🔲 |
 | 04 | Novel Architectures | Geometric attention, compositional nets, dynamic manifolds | 🔲 |
 | 05 | Breakthrough Ideas | Your original contributions | 🔲 |
+| 06 | LoRA | Low-rank adaptation, QLoRA, DoRA, merge/unmerge | ✅ |
+
+Also in Module 07: **Hyperparameter Optimization** (grid, random, Bayesian/GP, TPE, Hyperband) ✅ and **Continual Learning** (EWC, Online EWC, Fisher information) ✅.
+
+## Module 09: GPU & Systems Programming
+
+**Why:** Algorithms are bounded by hardware. Knowing how the GPU actually executes your model is what separates using deep learning from engineering it.
+
+| # | Topic | Key Concepts | Status |
+|---|-------|-------------|--------|
+| 01 | GPU Architecture | SIMT, warps, memory hierarchy, coalescing, bank conflicts, occupancy | ✅ |
+| 02 | Custom Kernels | Parallel reduction, Blelloch scan, tiled matmul, Triton | ✅ |
+| 03 | Flash Attention | Online softmax, tiling, O(N) memory attention (v1/v2) | ✅ |
+| 04 | Mixed Precision | IEEE 754, FP16/BF16, loss scaling, AMP | ✅ |
+| 05 | Memory Optimization | Gradient checkpointing, activation recomputation, ZeRO | ✅ |
+| 06 | Distributed Training | Ring AllReduce, DDP, FSDP, pipeline & tensor parallelism | ✅ |
+| 07 | Profiling | Roofline model, arithmetic intensity, Amdahl's law | ✅ |
+
+## Module 10: Reinforcement Learning
+
+**Why:** Learning from interaction — and the machinery behind aligning language models.
+
+| # | Topic | Key Concepts | Status |
+|---|-------|-------------|--------|
+| 01 | Fundamentals | MDPs, value/policy iteration, Q-learning, SARSA, DQN | ✅ |
+| 02 | Policy Gradient | REINFORCE, baselines, GAE, actor-critic | ✅ |
+| 03 | PPO | Clipped surrogate objective, value clipping, diagnostics | ✅ |
+| 04 | RLHF | Bradley-Terry reward models, PPO with KL penalty, DPO | ✅ |
 
 ---
 
