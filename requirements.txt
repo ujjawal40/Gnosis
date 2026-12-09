@@ -11,6 +11,9 @@ torchvision>=0.15.0
 # === Data & ML ===
 scikit-learn>=1.3.0
 
+# === Optional: GPU kernels (Module 09, requires CUDA GPU) ===
+# triton>=2.1.0
+
 # === Utilities ===
 tqdm>=4.65.0
 Pillow>=10.0.0
